@@ -1,8 +1,8 @@
 # How to run this project on local
 
-Need to init npm on the project.
+> No need to init npm on the project7
 
-Then install http-server:
+Install http-server on the project:
 
 `npm install http-server -g`
 
